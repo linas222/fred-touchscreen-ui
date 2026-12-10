@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=FrED
+Comment=Open the live Fiber Extrusion Device interface
+Exec=/usr/bin/env QT_QPA_PLATFORM=xcb /home/pi/Desktop/fred/fred-device/start_fred.sh
+Icon=applications-engineering
+Terminal=false
+Categories=Science;Engineering;
